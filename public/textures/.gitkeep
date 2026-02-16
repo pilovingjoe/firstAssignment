@@ -1,0 +1,7 @@
+# Texture images go here
+# - wood.jpg
+# - checkerboard.png
+# - skybox/
+# - etc.
+#
+# Reference in code with: '/textures/wood.jpg'

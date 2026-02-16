@@ -1,0 +1,4 @@
+# TypeScript type definitions go here
+# - geometry.ts (Vertex, Mesh, etc.)
+# - scene.ts (SceneNode, Camera, Light, etc.)
+# - etc.
